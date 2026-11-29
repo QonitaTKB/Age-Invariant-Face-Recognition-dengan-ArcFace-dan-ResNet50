@@ -1,0 +1,10 @@
+venv310/
+CACD/
+CACD_preprocessed/
+CACD_preprocessed_debug/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+*.pth
+CACD.zip

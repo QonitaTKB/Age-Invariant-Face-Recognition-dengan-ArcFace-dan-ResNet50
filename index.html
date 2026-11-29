@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Face Verification</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="main-container">
+
+    <!-- LEFT SIDE -->
+    <div class="left-panel">
+        <h1>FACE<br>VERIFICATION</h1>
+        <div class="line"></div>
+
+        <div class="result-text">
+            <p><b>RESULT:</b></p>
+            <p id="decision">-</p>
+
+            <p><b>SIMILARITY:</b></p>
+            <p id="similarity">-</p>
+        </div>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right-panel">
+        <div class="card">
+
+            <div class="upload-container">
+                <label class="upload-box">
+                    <!-- accept="image/*" mencegah user pilih file selain gambar -->
+                    <input type="file" id="img1" accept="image/*" hidden
+                           onchange="previewImage(this, 'preview1', 'text1')">
+                    <span id="text1">UPLOAD IMAGE</span>
+                    <img id="preview1" alt="Preview gambar 1">
+                </label>
+
+                <label class="upload-box">
+                    <input type="file" id="img2" accept="image/*" hidden
+                           onchange="previewImage(this, 'preview2', 'text2')">
+                    <span id="text2">UPLOAD IMAGE</span>
+                    <img id="preview2" alt="Preview gambar 2">
+                </label>
+            </div>
+
+            <div class="button-group">
+                <button onclick="verifyFace()" class="btn btn-verify">VERIFY</button>
+                <button onclick="resetForm()" class="btn btn-reset">RESET</button>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

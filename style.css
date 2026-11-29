@@ -1,0 +1,145 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #e6ddb5;
+}
+
+/* MAIN */
+.main-container {
+    display: flex;
+    height: 100vh;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* LEFT */
+.left-panel {
+    width: 35%;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.left-panel h1 {
+    margin-bottom: 30px;
+}
+
+.line {
+    width: 200px;
+    height: 3px;
+    background: black;
+    margin-bottom: 20px;
+}
+
+.result-text {
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+.result-text p {
+    margin: 6px 0;
+    font-size: 15px;
+}
+
+/* RIGHT */
+.right-panel {
+    width: 65%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* CARD */
+.card {
+    background: #9aa57d;
+    padding: 50px;
+    border-radius: 25px;
+    box-shadow: 10px 10px 0 #2c2c2c;
+}
+
+/* UPLOAD */
+.upload-container {
+    display: flex;
+    gap: 30px;
+}
+
+.upload-box {
+    width: 260px;
+    height: 260px;
+    border: 2px dashed #333;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    cursor: pointer;
+    background: #c7c7c7;
+    transition: 0.2s;
+}
+
+.upload-box:hover {
+    border-color: black;
+    transform: scale(1.03);
+}
+
+.upload-box span {
+    position: absolute;
+    font-size: 14px;
+}
+
+.upload-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    display: none;
+}
+
+/* BUTTON */
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-verify {
+    background: #2c2c2c;
+    color: white;
+}
+
+.btn-reset {
+    background: #ddd;
+}
+
+/* ... semua CSS lama kamu tidak perlu diubah, tambahkan ini di bagian bawah ... */
+
+/* Warna hasil verifikasi */
+#decision.result-same {
+    color: #2a7a2a;
+    font-weight: bold;
+}
+
+#decision.result-different {
+    color: #b22222;
+    font-weight: bold;
+}
+
+#decision.result-error {
+    color: #888;
+    font-style: italic;
+}
