@@ -25,7 +25,7 @@ CACD (Cross-Age Celebrity Dataset), a subset of 121 identities / 8,442 images.
 | Metric | Value |
 |---|---|
 | Verification accuracy | 86.10% |
-| AUC | 0.932 |
+| AUC | 0.9077 |
 | EER | 0.11 |
 
 <img width="699" height="488" alt="ROC curve" src="https://github.com/user-attachments/assets/6c9b19e3-b5c0-4669-90f4-eb3d3c221ba2" />
