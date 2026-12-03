@@ -1,4 +1,4 @@
-# Age-Invariant Face Recognition with ArcFace and ResNet50
+# Age-Invariant Face Verification with ArcFace and ResNet50
 
 A cross-age face verification system that determines whether two photos taken
 at different ages belong to the same person.
